@@ -67,4 +67,14 @@ foreach ($usuarios as $usuario) {
 
     echo "<hr>";
 }
+
+//  Outros recursos importantes 
+//  Função	                    Finalidade
+//  count($array)	            Conta os elementos
+//  array_keys($array)	        Retorna todas as chaves
+//  array_values($array)	    Retorna todos os valores
+//  array_key_exists()	        Verifica se uma chave existe
+//  in_array()	                Verifica se um valor existe
+//  array_push()	            Adiciona elementos ao final
+//  unset()	                    Remove um elemento
 ?>
