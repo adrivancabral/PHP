@@ -21,5 +21,5 @@ if (isset($_COOKIE["usuario"])) {
 }
 
 // Excluindo um Cookie - para excluir um cookie, pode definir a expiração no passado
-setcookie("usuario", "", time() - 3600);
+setcookie("usuario", "", time() - 3600); // Solicita ao navegador que remova o cookie 
 ?>
