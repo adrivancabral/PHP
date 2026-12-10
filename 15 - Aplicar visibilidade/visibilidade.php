@@ -29,6 +29,6 @@ class Carro3 extends Veiculo3 {
         echo $this->marca3;
     }
 }
-$carro = new Carro3(); 
-$carro->mostrarMarca(); // A classe carro conseguiu acessar $marca3 porque herdou de vaículo
+$carro3 = new Carro3(); 
+$carro3->mostrarMarca(); // A classe carro conseguiu acessar $marca3 porque herdou de vaículo
 ?>
