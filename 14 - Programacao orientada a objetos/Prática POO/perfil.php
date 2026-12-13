@@ -1,5 +1,5 @@
 <?php
-class pessoa {
+class pessoa1 {
     public string $nome;
     public int $idade;
     public string $profissao;
@@ -17,7 +17,7 @@ class pessoa {
     }
 }
 
-$meuPerfil1 = new pessoa();
+$meuPerfil1 = new pessoa1();
 
 $meuPerfil1->nome = "Adrivan";
 $meuPerfil1->idade = 30;

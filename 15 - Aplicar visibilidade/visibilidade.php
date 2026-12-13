@@ -2,10 +2,10 @@
 // Modificadores de visibilidade 
 
 // Public - Permite acessar o atributo ou método de qualquer lugar
-class Veiculo {
+class Veiculo10 {
     public string $marca;
 }
-$carro = new Veiculo();
+$carro = new Veiculo10();
 $carro->marca = "Hyundai";
 echo $carro->marca;
 echo "<br>";
