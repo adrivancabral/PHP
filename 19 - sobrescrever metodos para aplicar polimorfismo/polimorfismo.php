@@ -24,6 +24,6 @@ function iniciarVeiculo(Veiculo01 $veiculo): void {
 $carro = new Carro01();
 $moto = new Moto01();
 
-$carro->ligar();
-$moto->ligar();
+iniciarVeiculo($carro);
+iniciarVeiculo($moto)
 ?> 
