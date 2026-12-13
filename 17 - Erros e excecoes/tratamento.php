@@ -42,4 +42,14 @@ try {
 } finally {
     echo "Finalizando operação.";
 }
+
+// RESUMO : 
+
+//  Comando-	    Significado-
+//  try	            Tenta executar um código.
+//  catch	        Captura uma exceção.
+//  throw	        Lança uma exceção.
+//  new             Exception()	Cria uma exceção.
+//  getMessage()	Recupera a mensagem.
+//  finally	        Executa a finalização.
 ?>
